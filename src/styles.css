@@ -1,0 +1,13 @@
+.account {
+  padding: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.account.selected {
+  background-color: #eef;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+}
