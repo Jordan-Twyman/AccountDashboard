@@ -1,13 +1,28 @@
+body {
+  display: block;
+}
+
+#accountDashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.accountList {
+  display: flex;
+}
+
 .account {
   padding: 0.5rem;
   margin-bottom: 0.25rem;
 }
 
 .account.selected {
-  background-color: #eef;
+  background-color: rgba(238, 238, 255, 0.6);
   font-weight: bold;
 }
 
 .error {
   color: red;
 }
+

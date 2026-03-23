@@ -12,17 +12,17 @@ export default function AccountList({
   onSelect,
 }: AccountListProps) {
   return (
-    <ul>
+    <div className="accountList">
       {accounts.map((account) => (
-        <li
+        <div
           key={account.id}
           className={`account ${account.id === selectedAccountId ? "selected" : ""}`}
         >
           <button onClick={() => onSelect(account.id)}>
             {account.name} — ${account.balance.toFixed(2)}
           </button>
-        </li>
+        </div>
       ))}
-    </ul>
+    </div>
   );
 }

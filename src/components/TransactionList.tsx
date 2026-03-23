@@ -11,7 +11,7 @@ export default function TransactionList({
     <ul>
       {transactions.map((tx) => (
         <li key={tx.id}>
-          {tx.date} — {tx.description} (${tx.amount})
+          {tx.date} — {tx.description} {tx.type === 'credit' ? `$${tx.amount}` : `-$${tx.amount}`}
         </li>
       ))}
     </ul>

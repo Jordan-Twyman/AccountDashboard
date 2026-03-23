@@ -67,7 +67,7 @@ export default function Dashboard() {
   }
 
   return (
-    <div>
+    <div id='accountDashboard'>
       <h2>Accounts</h2>
       <AccountList
         accounts={accounts}
@@ -77,6 +77,21 @@ export default function Dashboard() {
       {selectedAccountId && (
         <>
           <h3>Transactions</h3>
+          <div>
+            <input
+              type="number"
+              placeholder="Min amount"
+              value={minAmount}
+              onChange={(e) => setMinAmount(e.target.value)}
+            />
+
+            <input
+              type="number"
+              placeholder="Max amount"
+              value={maxAmount}
+              onChange={(e) => setMaxAmount(e.target.value)}
+            />
+          </div>
           <TransactionList transactions={filteredTransactions} />{" "}
         </>
       )}
