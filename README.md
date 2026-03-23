@@ -1,73 +1,59 @@
-# React + TypeScript + Vite
+# Account Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+The Account Dashboard is a React-based web application that provides users with a clear and interactive view of their transaction history. The application focuses on presenting financial data in a structured, user-friendly interface while demonstrating core frontend engineering concepts such as state management, component architecture, and data-driven rendering.
 
-Currently, two official plugins are available:
+This project was built to simulate a real-world financial dashboard, where users can view and interact with account activity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Tech Stack
+- React
+- JavaScript (ES6+)
+- HTML5 / CSS3
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
+- Display of transaction history in a structured list or table format
+- Dynamic rendering of transaction data using React state
+- Component-based UI for scalability and reuse
+- Conditional rendering for handling empty or loading states
+- Responsive layout for different screen sizes
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Key Concepts Practiced
+- React Hooks (`useState`, `useEffect`)
+- Component composition and reusable UI patterns
+- Managing and rendering collections of data
+- Separation of concerns between UI and data logic
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## What I Learned
+- Managing and updating state across components
+- Structuring a React application for scalability
+- Breaking down UI into reusable components
+- Handling dynamic datasets in the UI
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Future Improvements
+- Add filtering and sorting for transactions
+- Implement search functionality
+- Add authentication
+- Improve error handling and loading states
+- Add charts or data visualizations
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## Getting Started
+
+### Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/AccountDashboard.git
+cd AccountDashboard
+npm install
+npm start
